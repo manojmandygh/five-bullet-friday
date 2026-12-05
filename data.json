@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "Tim Ferriss 5-Bullet Friday",
-    "generated": "2026-11-27",
-    "total": 2970,
+    "generated": "2026-12-04",
+    "total": 2971,
     "linksSource": "Notion native export (author-provided) + resolved fallback"
   },
   "categories": [
@@ -6174,6 +6174,13 @@
       "type": "podcast",
       "name": "Podcasts",
       "items": [
+        {
+          "title": "Jason Fried - Co-Founder and CEO of 37signals (The Tim Ferriss Show)",
+          "year": "2026",
+          "author": "",
+          "note": "Brand-new interview; complement to the Dec 4 greatest-hits edition",
+          "link": "https://tim.blog/2026/12/03/jason-fried-2/"
+        },
         {
           "title": "Henry Shukman #3 - Zen Master (The Tim Ferriss Show)",
           "year": "2026",
