@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "Tim Ferriss 5-Bullet Friday",
-    "generated": "2026-12-11",
-    "total": 2976,
+    "generated": "2026-12-19",
+    "total": 2983,
     "linksSource": "Notion native export (author-provided) + resolved fallback"
   },
   "categories": [
@@ -3339,6 +3339,13 @@
       "name": "Videos",
       "items": [
         {
+          "title": "A Christmas Miracle! The Random Show's Lost Tapes Trailer",
+          "year": "2026",
+          "author": "",
+          "note": "Trailer for the mega-compilation of Random Show episodes going back to 2009",
+          "link": "https://www.youtube.com/watch?v=Qs0f2zT1_PU"
+        },
+        {
           "title": "Using the difficulty - Sir Michael Parkinson clip",
           "year": "2026",
           "author": "",
@@ -6182,6 +6189,20 @@
       "name": "Podcasts",
       "items": [
         {
+          "title": "Dr. Rhonda Patrick - Brain health: lowering Alzheimer's and Parkinson's risk (The Tim Ferriss Show)",
+          "year": "2026",
+          "author": "",
+          "note": "Brand-new interview; complement to the Dec 19 edition",
+          "link": "https://tim.blog/2026/12/17/rhonda-patrick-brain-health/"
+        },
+        {
+          "title": "Elad Gil - Long-form conversation (The Tim Ferriss Show)",
+          "year": "2026",
+          "author": "",
+          "note": "Paired with his \"AI 10X in 2027\" essay",
+          "link": "https://tim.blog/2026/04/29/elad-gil/"
+        },
+        {
           "title": "Dr. Jonathan Downar - One-day brain stimulation for depression (The Tim Ferriss Show)",
           "year": "2026",
           "author": "",
@@ -6873,6 +6894,13 @@
       "type": "tool",
       "name": "Tools & Gadgets",
       "items": [
+        {
+          "title": "Hyperice Venom 2",
+          "year": "2026",
+          "author": "",
+          "note": "Low-back warm-up device Tim uses every morning post-surgery; heat plus vibration",
+          "link": "https://www.amazon.com/dp/B0BCL5QKNY?tag=offsitoftimfe-20"
+        },
         {
           "title": "Kuhn Rikon Epicurean Garlic Press",
           "year": "2026",
@@ -9348,6 +9376,20 @@
       "type": "essay",
       "name": "Articles & Essays",
       "items": [
+        {
+          "title": "AI 10X in 2027 - Elad Gil",
+          "year": "2026",
+          "author": "",
+          "note": "Why 2027 may be an even bigger AI year than 2026, and why the world has not caught up to what already exists",
+          "link": "http://blog.eladgil.com/p/ai-10x-in-2027"
+        },
+        {
+          "title": "Writes and Write-Nots - Paul Graham",
+          "year": "2026",
+          "author": "",
+          "note": "As AI takes over writing, a world split into those who still write and think, and those who do not",
+          "link": "https://paulgraham.com/writes.html"
+        },
         {
           "title": "Toxicological studies on the Inca frozen mummies from volcanoes in Peru and Argentina",
           "year": "2026",
@@ -13393,6 +13435,13 @@
       "type": "quote",
       "name": "Quotes",
       "items": [
+        {
+          "title": "'It is a characteristic tendency of human beings to indulge in emotions such as happiness, grief, or anger in response to present conditions, failing to balance these feelings with the awareness that present conditions are results of past causes. It is illogical to face the present only as an object of enjoyment or tolerance, neglecting to use it as the opportunity to create the future.' - Muso Soseki (1275-1351), Rinzai Zen Buddhist monk",
+          "year": "2026",
+          "author": "Muso Soseki",
+          "note": "Quote I'm pondering",
+          "link": "https://en.wikipedia.org/wiki/Mus%C5%8D_Soseki"
+        },
         {
           "title": "'Every problem, every dilemma, every dead end we find ourselves facing in life, only appears unsolvable inside a particular frame or point of view. Enlarge the box, or create another frame around the data, and problems vanish, while new opportunities appear.' - The Art of Possibility",
           "year": "2026",
