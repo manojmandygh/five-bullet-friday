@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "Tim Ferriss 5-Bullet Friday",
-    "generated": "2026-12-25",
-    "total": 2988,
+    "generated": "2027-01-01",
+    "total": 2995,
     "linksSource": "Notion native export (author-provided) + resolved fallback"
   },
   "categories": [
@@ -10,6 +10,13 @@
       "type": "book",
       "name": "Books",
       "items": [
+        {
+          "title": "Cabin Porn - Zach Klein & Steven Leckart",
+          "year": "2027",
+          "author": "",
+          "note": "Book Tim is rereading; handmade backcountry homes from the Cabin Porn site",
+          "link": "https://www.amazon.com/dp/0316378216?tag=offsitoftimfe-20"
+        },
         {
           "title": "The Left Hand of Darkness - Ursula K. Le Guin",
           "year": "2026",
@@ -3345,6 +3352,27 @@
       "type": "video",
       "name": "Videos",
       "items": [
+        {
+          "title": "Cunk on Life (Netflix)",
+          "year": "2027",
+          "author": "",
+          "note": "Mockumentary Tim calls far funnier than the teaser; Best in Show meets Ali G/Borat meets Attenborough",
+          "link": "https://www.netflix.com/title/81730530"
+        },
+        {
+          "title": "The Fastest Way to Improve Your Pistol Shooting - Shawn Ryan",
+          "year": "2027",
+          "author": "",
+          "note": "The 80/20 fundamentals: stance, grip, trigger control, red dot",
+          "link": "https://www.youtube.com/watch?v=3H8dLsB7RzU"
+        },
+        {
+          "title": "Running and gunning - The Tim Ferriss Experiment episode",
+          "year": "2027",
+          "author": "",
+          "note": "23-minute episode with Kevin Rose; more John Wick-style shooting practice",
+          "link": "https://www.youtube.com/watch?v=P6ySb3P64wm"
+        },
         {
           "title": "Reindeer cyclone (Instagram reel)",
           "year": "2026",
@@ -9411,6 +9439,27 @@
       "type": "essay",
       "name": "Articles & Essays",
       "items": [
+        {
+          "title": "Ridiculous Predictions - Kevin Kelly",
+          "year": "2027",
+          "author": "",
+          "note": "Short blog post Tim is reading; he agrees with the AI chip manufacturing call, not the humanoid-robot line",
+          "link": "https://kevinkelly.substack.com/p/ridiculous-predictions"
+        },
+        {
+          "title": "2026 Past Year Review",
+          "year": "2027",
+          "author": "",
+          "note": "Tim's step-by-step past-year-review process, his alternative to New Year's resolutions",
+          "link": "https://tim.blog/2025/12/26/past-year-review/"
+        },
+        {
+          "title": "A short letter to a friend who wants to get in shape",
+          "year": "2027",
+          "author": "",
+          "note": "Companion to the Jan 1 edition",
+          "link": "https://tim.blog/2021/01/19/2021-reboot-letter-to-a-friend-who-wants-to-get-in-shape/"
+        },
         {
           "title": "AI 10X in 2027 - Elad Gil",
           "year": "2026",
